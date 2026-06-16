@@ -1,0 +1,32 @@
+site_name: Datu Atzipenak 2º DAM
+site_url: https://RomanOlea.github.io/apuntes-ad
+
+theme:
+  name: material
+  language: es
+  logo: assets/EEM-logo-color.svg
+  favicon: assets/EEM-logo-color.svg
+  palette:
+    primary: indigo
+    accent: indigo
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+    - search.highlight
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - toc:
+      toc_depth: 0
+
+nav:
+  - Hasiera: index.md
+  - G1 — Fitxategiak:
+    - Gaia 1 — Fitxategiak:
+      - 1.1 — Testu laua: ad/gaia1/testu-lauak.md
+      - 1.2 — Binarioak: ad/gaia1/binarioak.md
